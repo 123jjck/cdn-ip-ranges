@@ -9822,7 +9822,7 @@ cloudflare,2400:cb00:f931::/48,
 cloudflare,2400:cb00:f932::/47,
 cloudflare,2400:cb00:f934::/47,
 cloudflare,2400:cb00:f936::/48,
-cloudflare,2400:cb00:fa12::/47,
+cloudflare,2400:cb00:fa12::/48,
 cloudflare,2400:cb00:fca0::/45,
 cloudflare,2400:cb00:fcb2::/47,
 cloudflare,2400:cb00:fcb4::/48,
@@ -10851,7 +10851,6 @@ constant,45.143.238.0/23,
 constant,45.151.98.0/23,
 constant,45.156.1.0/24,
 constant,45.196.112.0/24,
-constant,45.207.26.0/24,
 constant,46.34.61.0/24,
 constant,46.183.210.0/23,
 constant,46.183.212.0/22,
@@ -11732,7 +11731,7 @@ constant,2602:ff03:34::/47,
 constant,2602:ff03:39::/48,
 constant,2602:ff03:3a::/47,
 constant,2602:ff03:3c::/47,
-constant,2602:ff03:40::/47,
+constant,2602:ff03:40::/48,
 constant,2602:ff03:44::/47,
 constant,2602:ff03:46::/48,
 constant,2602:ff03:48::/47,
@@ -11801,6 +11800,7 @@ constant,2602:ff03:e2::/48,
 constant,2602:ff03:e4::/47,
 constant,2602:ff03:e6::/48,
 constant,2602:ff03:e9::/48,
+constant,2602:ff03:ea::/48,
 constant,2602:ff03:ed::/48,
 constant,2602:ff03:ee::/48,
 constant,2602:ff03:f2::/47,
@@ -11873,7 +11873,6 @@ constant,2602:ff03:198::/48,
 constant,2602:ff03:19c::/47,
 constant,2602:ff03:19e::/48,
 constant,2602:ff03:1a0::/48,
-constant,2602:ff03:1a5::/48,
 constant,2602:ff03:1a6::/47,
 constant,2602:ff03:1a9::/48,
 constant,2602:ff03:1ab::/48,
@@ -11932,6 +11931,7 @@ constant,2602:ff03:22d::/48,
 constant,2602:ff03:22e::/47,
 constant,2602:ff03:230::/48,
 constant,2602:ff03:232::/48,
+constant,2602:ff03:235::/48,
 constant,2602:ff03:236::/48,
 constant,2602:ff03:239::/48,
 constant,2602:ff03:23a::/48,
@@ -11974,8 +11974,11 @@ constant,2602:ff03:292::/48,
 constant,2602:ff03:294::/46,
 constant,2602:ff03:299::/48,
 constant,2602:ff03:29a::/48,
-constant,2602:ff03:29c::/46,
-constant,2602:ff03:2a0::/45,
+constant,2602:ff03:29c::/47,
+constant,2602:ff03:29e::/48,
+constant,2602:ff03:2a0::/48,
+constant,2602:ff03:2a2::/47,
+constant,2602:ff03:2a4::/46,
 constant,2602:ff03:2ab::/48,
 constant,2602:ff03:2ae::/48,
 constant,2602:ff03:2b1::/48,
@@ -12002,7 +12005,7 @@ constant,2602:ff03:2e9::/48,
 constant,2602:ff03:2ea::/47,
 constant,2602:ff03:2ec::/48,
 constant,2602:ff03:2ee::/48,
-constant,2602:ff03:2f0::/47,
+constant,2602:ff03:2f1::/48,
 constant,2602:ff03:2f3::/48,
 constant,2602:ff03:2f4::/47,
 constant,2602:ff03:2f6::/48,
@@ -12033,14 +12036,14 @@ constant,2602:ff03:330::/45,
 constant,2602:ff03:33a::/47,
 constant,2602:ff03:33d::/48,
 constant,2602:ff03:340::/46,
-constant,2602:ff03:345::/48,
+constant,2602:ff03:344::/47,
 constant,2602:ff03:347::/48,
 constant,2602:ff03:348::/47,
 constant,2602:ff03:34c::/46,
 constant,2602:ff03:350::/48,
 constant,2602:ff03:352::/48,
 constant,2602:ff03:354::/46,
-constant,2602:ff03:358::/47,
+constant,2602:ff03:358::/48,
 constant,2602:ff03:35a::/48,
 constant,2602:ff03:35c::/46,
 constant,2602:ff03:360::/47,
@@ -12086,7 +12089,7 @@ constant,2602:ff03:3bc::/46,
 constant,2602:ff03:3c0::/46,
 constant,2602:ff03:3c5::/48,
 constant,2602:ff03:3c6::/48,
-constant,2602:ff03:3c8::/47,
+constant,2602:ff03:3c8::/48,
 constant,2602:ff03:3ca::/48,
 constant,2602:ff03:3cd::/48,
 constant,2602:ff03:3ce::/47,
@@ -12115,9 +12118,7 @@ constant,2602:ff03:408::/47,
 constant,2602:ff03:40b::/48,
 constant,2602:ff03:40d::/48,
 constant,2602:ff03:40e::/47,
-constant,2602:ff03:410::/46,
-constant,2602:ff03:415::/48,
-constant,2602:ff03:416::/47,
+constant,2602:ff03:410::/45,
 constant,2602:ff03:418::/46,
 constant,2602:ff03:41c::/48,
 constant,2602:ff03:41e::/47,
@@ -12134,9 +12135,7 @@ constant,2602:ff03:43e::/48,
 constant,2602:ff03:440::/48,
 constant,2602:ff03:442::/47,
 constant,2602:ff03:444::/46,
-constant,2602:ff03:448::/47,
-constant,2602:ff03:44a::/48,
-constant,2602:ff03:44c::/46,
+constant,2602:ff03:448::/45,
 constant,2602:ff03:450::/44,
 constant,2602:ff03:461::/48,
 constant,2602:ff03:462::/47,
@@ -12193,7 +12192,7 @@ constant,2602:ff03:4e7::/48,
 constant,2602:ff03:4e8::/46,
 constant,2602:ff03:4ec::/47,
 constant,2602:ff03:4ef::/48,
-constant,2602:ff03:4f0::/48,
+constant,2602:ff03:4f0::/47,
 constant,2602:ff03:4f4::/47,
 constant,2602:ff03:4f6::/48,
 constant,2602:ff03:4f8::/46,
@@ -12252,11 +12251,9 @@ constant,2602:ff03:57e::/47,
 constant,2602:ff03:580::/46,
 constant,2602:ff03:584::/48,
 constant,2602:ff03:588::/47,
-constant,2602:ff03:58b::/48,
 constant,2602:ff03:58c::/46,
 constant,2602:ff03:592::/47,
-constant,2602:ff03:594::/47,
-constant,2602:ff03:597::/48,
+constant,2602:ff03:594::/46,
 constant,2602:ff03:598::/46,
 constant,2602:ff03:59d::/48,
 constant,2602:ff03:5a0::/46,
@@ -12290,7 +12287,7 @@ constant,2602:ff03:5de::/48,
 constant,2602:ff03:5e1::/48,
 constant,2602:ff03:5e2::/47,
 constant,2602:ff03:5e5::/48,
-constant,2602:ff03:5e6::/48,
+constant,2602:ff03:5e6::/47,
 constant,2602:ff03:5e8::/46,
 constant,2602:ff03:5ec::/47,
 constant,2602:ff03:5ef::/48,
@@ -12327,7 +12324,6 @@ constant,2602:ff03:641::/48,
 constant,2602:ff03:642::/47,
 constant,2602:ff03:646::/48,
 constant,2602:ff03:648::/46,
-constant,2602:ff03:64c::/48,
 constant,2602:ff03:64e::/47,
 constant,2602:ff03:653::/48,
 constant,2602:ff03:654::/48,
@@ -12402,6 +12398,7 @@ constant,2602:ff03:710::/45,
 constant,2602:ff03:719::/48,
 constant,2602:ff03:71a::/47,
 constant,2602:ff03:71c::/47,
+constant,2602:ff03:71e::/48,
 constant,2602:ff03:722::/47,
 constant,2602:ff03:724::/46,
 constant,2602:ff03:72b::/48,
@@ -12431,8 +12428,7 @@ constant,2602:ff03:76c::/48,
 constant,2602:ff03:76e::/48,
 constant,2602:ff03:770::/47,
 constant,2602:ff03:773::/48,
-constant,2602:ff03:774::/48,
-constant,2602:ff03:776::/47,
+constant,2602:ff03:774::/46,
 constant,2602:ff03:778::/48,
 constant,2602:ff03:77a::/47,
 constant,2602:ff03:77d::/48,
@@ -12448,7 +12444,8 @@ constant,2602:ff03:78e::/48,
 constant,2602:ff03:792::/47,
 constant,2602:ff03:794::/47,
 constant,2602:ff03:796::/48,
-constant,2602:ff03:798::/46,
+constant,2602:ff03:799::/48,
+constant,2602:ff03:79a::/47,
 constant,2602:ff03:79c::/47,
 constant,2602:ff03:79f::/48,
 constant,2602:ff03:7a0::/47,
@@ -12500,7 +12497,6 @@ constant,2602:ff03:818::/46,
 constant,2602:ff03:81c::/48,
 constant,2602:ff03:81f::/48,
 constant,2602:ff03:820::/46,
-constant,2602:ff03:824::/48,
 constant,2602:ff03:827::/48,
 constant,2602:ff03:828::/47,
 constant,2602:ff03:82a::/48,
@@ -12544,7 +12540,6 @@ constant,2602:ff03:88a::/48,
 constant,2602:ff03:88c::/46,
 constant,2602:ff03:890::/46,
 constant,2602:ff03:896::/47,
-constant,2602:ff03:899::/48,
 constant,2602:ff03:89b::/48,
 constant,2602:ff03:89c::/46,
 constant,2602:ff03:8a0::/45,
@@ -12563,7 +12558,9 @@ constant,2602:ff03:8c6::/47,
 constant,2602:ff03:8ca::/47,
 constant,2602:ff03:8cc::/47,
 constant,2602:ff03:8cf::/48,
-constant,2602:ff03:8d0::/45,
+constant,2602:ff03:8d0::/48,
+constant,2602:ff03:8d2::/47,
+constant,2602:ff03:8d4::/46,
 constant,2602:ff03:8d8::/46,
 constant,2602:ff03:8dc::/47,
 constant,2602:ff03:8df::/48,
@@ -12638,7 +12635,7 @@ constant,2602:ff03:9a1::/48,
 constant,2602:ff03:9a3::/48,
 constant,2602:ff03:9a4::/47,
 constant,2602:ff03:9a6::/48,
-constant,2602:ff03:9a8::/47,
+constant,2602:ff03:9a8::/48,
 constant,2602:ff03:9ab::/48,
 constant,2602:ff03:9ad::/48,
 constant,2602:ff03:9ae::/47,
@@ -12648,7 +12645,9 @@ constant,2602:ff03:9b7::/48,
 constant,2602:ff03:9ba::/48,
 constant,2602:ff03:9bd::/48,
 constant,2602:ff03:9be::/47,
-constant,2602:ff03:9c0::/45,
+constant,2602:ff03:9c1::/48,
+constant,2602:ff03:9c2::/47,
+constant,2602:ff03:9c4::/46,
 constant,2602:ff03:9c8::/47,
 constant,2602:ff03:9ca::/48,
 constant,2602:ff03:9cc::/47,
@@ -12727,9 +12726,7 @@ constant,2602:ff03:a85::/48,
 constant,2602:ff03:a86::/47,
 constant,2602:ff03:a88::/46,
 constant,2602:ff03:a8c::/47,
-constant,2602:ff03:a90::/47,
-constant,2602:ff03:a93::/48,
-constant,2602:ff03:a94::/46,
+constant,2602:ff03:a90::/45,
 constant,2602:ff03:a98::/47,
 constant,2602:ff03:a9b::/48,
 constant,2602:ff03:a9c::/46,
@@ -12747,7 +12744,8 @@ constant,2602:ff03:ab8::/47,
 constant,2602:ff03:aba::/48,
 constant,2602:ff03:abd::/48,
 constant,2602:ff03:abe::/48,
-constant,2602:ff03:ac0::/46,
+constant,2602:ff03:ac1::/48,
+constant,2602:ff03:ac2::/47,
 constant,2602:ff03:ac5::/48,
 constant,2602:ff03:ac6::/47,
 constant,2602:ff03:ac9::/48,
@@ -12812,6 +12810,7 @@ constant,2602:ff03:b5c::/47,
 constant,2602:ff03:b5f::/48,
 constant,2602:ff03:b60::/48,
 constant,2602:ff03:b62::/47,
+constant,2602:ff03:b64::/48,
 constant,2602:ff03:b66::/48,
 constant,2602:ff03:b68::/48,
 constant,2602:ff03:b6a::/48,
@@ -12837,7 +12836,7 @@ constant,2602:ff03:b9c::/46,
 constant,2602:ff03:ba0::/48,
 constant,2602:ff03:ba2::/48,
 constant,2602:ff03:ba4::/48,
-constant,2602:ff03:ba7::/48,
+constant,2602:ff03:ba6::/47,
 constant,2602:ff03:ba8::/47,
 constant,2602:ff03:baa::/48,
 constant,2602:ff03:bad::/48,
@@ -12863,9 +12862,8 @@ constant,2602:ff03:bde::/48,
 constant,2602:ff03:be0::/47,
 constant,2602:ff03:be2::/48,
 constant,2602:ff03:be4::/48,
-constant,2602:ff03:be6::/47,
-constant,2602:ff03:be8::/47,
-constant,2602:ff03:bea::/48,
+constant,2602:ff03:be7::/48,
+constant,2602:ff03:be8::/46,
 constant,2602:ff03:bed::/48,
 constant,2602:ff03:bee::/47,
 constant,2602:ff03:bf0::/46,
@@ -12909,7 +12907,6 @@ constant,2602:ff03:c58::/48,
 constant,2602:ff03:c5a::/47,
 constant,2602:ff03:c5c::/48,
 constant,2602:ff03:c5e::/47,
-constant,2602:ff03:c60::/48,
 constant,2602:ff03:c64::/48,
 constant,2602:ff03:c66::/47,
 constant,2602:ff03:c68::/48,
@@ -12946,7 +12943,6 @@ constant,2602:ff03:cb0::/48,
 constant,2602:ff03:cb2::/47,
 constant,2602:ff03:cb5::/48,
 constant,2602:ff03:cb6::/47,
-constant,2602:ff03:cb9::/48,
 constant,2602:ff03:cba::/47,
 constant,2602:ff03:cbc::/47,
 constant,2602:ff03:cc0::/48,
@@ -13047,9 +13043,7 @@ constant,2602:ff03:dd0::/47,
 constant,2602:ff03:dd3::/48,
 constant,2602:ff03:dd4::/48,
 constant,2602:ff03:dd6::/47,
-constant,2602:ff03:dd9::/48,
-constant,2602:ff03:dda::/47,
-constant,2602:ff03:ddc::/46,
+constant,2602:ff03:dd8::/45,
 constant,2602:ff03:de0::/46,
 constant,2602:ff03:de4::/48,
 constant,2602:ff03:de6::/47,
@@ -13057,8 +13051,7 @@ constant,2602:ff03:de8::/47,
 constant,2602:ff03:dea::/48,
 constant,2602:ff03:ded::/48,
 constant,2602:ff03:dee::/47,
-constant,2602:ff03:df1::/48,
-constant,2602:ff03:df2::/47,
+constant,2602:ff03:df0::/46,
 constant,2602:ff03:df4::/47,
 constant,2602:ff03:df7::/48,
 constant,2602:ff03:df8::/48,
@@ -13100,12 +13093,12 @@ constant,2602:ff03:e4d::/48,
 constant,2602:ff03:e4f::/48,
 constant,2602:ff03:e50::/48,
 constant,2602:ff03:e52::/47,
-constant,2602:ff03:e54::/48,
-constant,2602:ff03:e56::/47,
+constant,2602:ff03:e54::/46,
 constant,2602:ff03:e59::/48,
 constant,2602:ff03:e5a::/47,
 constant,2602:ff03:e5c::/46,
 constant,2602:ff03:e60::/47,
+constant,2602:ff03:e64::/48,
 constant,2602:ff03:e66::/48,
 constant,2602:ff03:e69::/48,
 constant,2602:ff03:e6b::/48,
@@ -13133,7 +13126,6 @@ constant,2602:ff03:e98::/47,
 constant,2602:ff03:e9d::/48,
 constant,2602:ff03:e9f::/48,
 constant,2602:ff03:ea0::/48,
-constant,2602:ff03:ea5::/48,
 constant,2602:ff03:ea6::/47,
 constant,2602:ff03:ea9::/48,
 constant,2602:ff03:eab::/48,
@@ -13181,7 +13173,7 @@ constant,2602:ff03:f0f::/48,
 constant,2602:ff03:f10::/46,
 constant,2602:ff03:f14::/47,
 constant,2602:ff03:f17::/48,
-constant,2602:ff03:f19::/48,
+constant,2602:ff03:f18::/47,
 constant,2602:ff03:f1c::/46,
 constant,2602:ff03:f21::/48,
 constant,2602:ff03:f22::/47,
@@ -13265,7 +13257,7 @@ constant,2602:ff03:ff4::/48,
 constant,2602:ff03:ff6::/47,
 constant,2602:ff03:ff8::/48,
 constant,2602:ff03:ffa::/48,
-constant,2602:ff03:ffc::/47,
+constant,2602:ff03:ffc::/48,
 constant,2602:ff03:ffe::/48,
 constant,2602:ffc5:108::/48,
 constant,2602:ffc5:200::/48,
@@ -13344,8 +13336,8 @@ constant,2a10:ccc1:40e::/48,
 constant,2a10:ccc1:411::/48,
 constant,2a10:ccc1:412::/48,
 constant,2a10:ccc1:414::/46,
+constant,2a10:ccc1:418::/47,
 constant,2a10:ccc1:41a::/48,
-constant,2a10:ccc1:41d::/48,
 constant,2a10:ccc1:420::/47,
 constant,2a10:ccc1:424::/47,
 constant,2a10:ccc1:428::/48,
@@ -13357,8 +13349,9 @@ constant,2a10:ccc1:436::/47,
 constant,2a10:ccc1:439::/48,
 constant,2a10:ccc1:43a::/47,
 constant,2a10:ccc1:43c::/46,
-constant,2a10:ccc1:441::/48,
+constant,2a10:ccc1:440::/47,
 constant,2a10:ccc1:442::/48,
+constant,2a10:ccc1:446::/48,
 constant,2a10:ccc1:448::/48,
 constant,2a10:ccc1:44a::/47,
 constant,2a10:ccc1:44c::/48,
@@ -13367,7 +13360,8 @@ constant,2a10:ccc1:450::/46,
 constant,2a10:ccc1:454::/48,
 constant,2a10:ccc1:456::/47,
 constant,2a10:ccc1:45a::/47,
-constant,2a10:ccc1:45c::/46,
+constant,2a10:ccc1:45d::/48,
+constant,2a10:ccc1:45e::/47,
 constant,2a10:ccc1:460::/47,
 constant,2a10:ccc1:463::/48,
 constant,2a10:ccc1:464::/47,
@@ -13386,21 +13380,22 @@ constant,2a10:ccc1:47e::/47,
 constant,2a10:ccc1:480::/48,
 constant,2a10:ccc1:482::/47,
 constant,2a10:ccc1:487::/48,
-constant,2a10:ccc1:488::/47,
-constant,2a10:ccc1:48a::/48,
+constant,2a10:ccc1:488::/46,
 constant,2a10:ccc1:48d::/48,
 constant,2a10:ccc1:48f::/48,
 constant,2a10:ccc1:490::/47,
 constant,2a10:ccc1:492::/48,
 constant,2a10:ccc1:495::/48,
-constant,2a10:ccc1:496::/48,
+constant,2a10:ccc1:496::/47,
 constant,2a10:ccc1:498::/47,
 constant,2a10:ccc1:49a::/48,
 constant,2a10:ccc1:49c::/47,
 constant,2a10:ccc1:49f::/48,
 constant,2a10:ccc1:4a0::/46,
 constant,2a10:ccc1:4a6::/47,
-constant,2a10:ccc1:4a8::/45,
+constant,2a10:ccc1:4a8::/48,
+constant,2a10:ccc1:4aa::/47,
+constant,2a10:ccc1:4ac::/46,
 constant,2a10:ccc1:4b0::/46,
 constant,2a10:ccc1:4b6::/48,
 constant,2a10:ccc1:4b8::/46,
@@ -13409,11 +13404,12 @@ constant,2a10:ccc1:4bf::/48,
 constant,2a10:ccc1:4c0::/47,
 constant,2a10:ccc1:4c2::/48,
 constant,2a10:ccc1:4c4::/46,
-constant,2a10:ccc1:4c8::/46,
+constant,2a10:ccc1:4c9::/48,
+constant,2a10:ccc1:4ca::/47,
 constant,2a10:ccc1:4cd::/48,
 constant,2a10:ccc1:4ce::/47,
 constant,2a10:ccc1:4d1::/48,
-constant,2a10:ccc1:4d2::/48,
+constant,2a10:ccc1:4d2::/47,
 constant,2a10:ccc1:4d4::/47,
 constant,2a10:ccc1:4d7::/48,
 constant,2a10:ccc1:4d8::/47,
@@ -13428,8 +13424,7 @@ constant,2a10:ccc1:4e8::/47,
 constant,2a10:ccc1:4eb::/48,
 constant,2a10:ccc1:4ed::/48,
 constant,2a10:ccc1:4ef::/48,
-constant,2a10:ccc1:4f0::/47,
-constant,2a10:ccc1:4f2::/48,
+constant,2a10:ccc1:4f0::/46,
 constant,2a10:ccc1:4f4::/47,
 constant,2a10:ccc1:4f7::/48,
 constant,2a10:ccc1:4fd::/48,
@@ -13479,6 +13474,7 @@ constant,2a14:7583:f07c::/46,
 constant,2a14:7583:f080::/46,
 constant,2a14:7583:f088::/45,
 constant,2a14:7583:f090::/44,
+constant,2a14:7583:f0a0::/46,
 constant,2a14:7583:f0a8::/45,
 constant,2a14:7583:f0c4::/46,
 constant,2a14:7583:f0c8::/46,
@@ -17183,6 +17179,7 @@ digitalocean,168.144.144.0/20,IN-KA
 digitalocean,168.144.176.0/20,IN-KA
 digitalocean,168.144.208.0/20,IN-KA
 digitalocean,174.138.120.0/22,IN-KA
+digitalocean,201.79.160.0/22,IN-KA
 digitalocean,206.189.128.0/20,IN-KA
 digitalocean,209.38.120.0/21,IN-KA
 digitalocean,2400:6180:100:d0::/64,IN-KA
@@ -17728,6 +17725,7 @@ digitalocean,2604:a880:6:7::/64,US-VA
 discord-voice,35.217.20.191/32,finland14000
 discord-voice,35.217.1.66/32,finland14002
 discord-voice,35.217.7.247/32,finland14003
+discord-voice,35.217.51.155/32,finland14004
 discord-voice,35.217.0.45/32,finland14006
 discord-voice,35.217.15.9/32,finland14010
 discord-voice,35.217.15.161/32,finland14011
@@ -17771,6 +17769,7 @@ discord-voice,35.217.41.192/32,finland14060
 discord-voice,35.217.42.230/32,finland14061
 discord-voice,35.217.51.254/32,finland14062
 discord-voice,35.217.50.234/32,finland14063
+discord-voice,35.217.42.9/32,finland14064
 discord-voice,35.217.60.24/32,finland14066
 discord-voice,35.217.17.117/32,finland14067
 discord-voice,35.217.5.93/32,finland14068
@@ -17783,10 +17782,12 @@ discord-voice,35.217.54.23/32,finland14076
 discord-voice,35.217.19.177/32,finland14078
 discord-voice,35.217.41.106/32,finland14079
 discord-voice,35.217.43.188/32,finland14082
+discord-voice,35.217.38.5/32,finland14084
 discord-voice,35.217.57.225/32,finland14085
 discord-voice,35.217.7.100/32,finland14086
 discord-voice,35.217.42.91/32,finland14088
 discord-voice,35.217.0.67/32,finland14089
+discord-voice,35.217.1.178/32,finland14091
 discord-voice,35.217.51.121/32,finland14092
 discord-voice,35.217.0.212/32,finland14093
 discord-voice,35.217.3.118/32,finland14094
@@ -17809,6 +17810,7 @@ discord-voice,35.217.25.158/32,finland14115
 discord-voice,35.217.1.249/32,finland14116
 discord-voice,35.217.28.208/32,finland14129
 discord-voice,35.217.23.62/32,finland14130
+discord-voice,35.217.10.28/32,finland14139
 discord-voice,35.217.31.203/32,finland14140
 discord-voice,35.217.43.201/32,finland14141
 discord-voice,35.217.7.37/32,finland14145
@@ -17829,10 +17831,8 @@ discord-voice,34.0.62.249/32,santiago11016
 discord-voice,34.0.63.11/32,santiago11017
 discord-voice,34.0.59.189/32,santiago11018
 discord-voice,34.0.52.5/32,santiago11019
-discord-voice,34.0.56.59/32,santiago11020
 discord-voice,34.0.61.110/32,santiago11021
 discord-voice,34.0.48.105/32,santiago11022
-discord-voice,34.0.53.193/32,santiago11023
 discord-voice,34.0.52.184/32,santiago11025
 discord-voice,34.0.62.143/32,santiago11027
 discord-voice,34.0.52.157/32,santiago11028
@@ -17846,6 +17846,7 @@ discord-voice,34.0.55.215/32,santiago11035
 discord-voice,34.0.56.6/32,santiago11036
 discord-voice,34.0.54.68/32,santiago11038
 discord-voice,35.213.46.184/32,south-korea-streams14000
+discord-voice,35.213.28.165/32,south-korea-streams14001
 discord-voice,35.213.94.211/32,south-korea-streams14002
 discord-voice,35.213.107.182/32,south-korea-streams14003
 discord-voice,35.213.53.88/32,south-korea-streams14004
@@ -17853,7 +17854,6 @@ discord-voice,35.213.21.118/32,south-korea-streams14006
 discord-voice,35.213.111.31/32,south-korea-streams14007
 discord-voice,35.213.80.31/32,south-korea-streams14008
 discord-voice,35.213.90.194/32,south-korea-streams14010
-discord-voice,35.213.117.212/32,south-korea-streams14011
 discord-voice,35.213.40.177/32,south-korea-streams14013
 discord-voice,35.213.73.43/32,south-korea-streams14014
 discord-voice,35.213.61.33/32,south-korea-streams14015
@@ -17870,7 +17870,6 @@ discord-voice,35.213.100.87/32,south-korea-streams14030
 discord-voice,35.213.100.244/32,south-korea-streams14033
 discord-voice,35.213.34.144/32,south-korea-streams14034
 discord-voice,35.213.37.239/32,south-korea-streams14035
-discord-voice,35.213.23.156/32,south-korea-streams14037
 discord-voice,35.213.68.77/32,south-korea-streams14038
 discord-voice,35.213.111.138/32,south-korea-streams14039
 discord-voice,35.213.41.3/32,south-korea-streams14040
@@ -17878,15 +17877,16 @@ discord-voice,35.213.125.232/32,south-korea-streams14041
 discord-voice,35.213.102.22/32,south-korea-streams14042
 discord-voice,35.213.33.4/32,south-korea-streams14043
 discord-voice,35.213.25.53/32,south-korea-streams14046
+discord-voice,35.213.22.153/32,south-korea-streams14047
 discord-voice,35.213.80.218/32,south-korea-streams14049
 discord-voice,35.213.58.176/32,south-korea-streams14051
 discord-voice,35.213.27.192/32,south-korea-streams14052
 discord-voice,35.213.125.204/32,south-korea-streams14053
 discord-voice,35.213.115.231/32,south-korea-streams14054
-discord-voice,35.213.116.136/32,south-korea-streams14056
 discord-voice,35.213.7.179/32,south-korea-streams14057
 discord-voice,35.213.17.190/32,south-korea-streams14058
 discord-voice,35.213.59.235/32,south-korea-streams14059
+discord-voice,35.213.43.1/32,south-korea-streams14061
 discord-voice,35.213.89.237/32,south-korea-streams14062
 discord-voice,35.213.76.233/32,south-korea-streams14063
 discord-voice,35.213.10.217/32,south-korea-streams14064
@@ -17904,7 +17904,6 @@ discord-voice,35.213.25.207/32,south-korea-streams14077
 discord-voice,35.213.83.235/32,south-korea-streams14079
 discord-voice,35.213.18.148/32,south-korea-streams14080
 discord-voice,35.213.88.36/32,south-korea-streams14081
-discord-voice,35.213.70.224/32,south-korea-streams14082
 discord-voice,35.213.49.172/32,south-korea-streams14083
 discord-voice,35.213.67.62/32,south-korea-streams14084
 discord-voice,35.213.115.240/32,south-korea-streams14085
@@ -17915,14 +17914,15 @@ discord-voice,35.213.58.42/32,south-korea-streams14090
 discord-voice,35.213.6.71/32,south-korea-streams14091
 discord-voice,35.213.31.3/32,south-korea-streams14092
 discord-voice,35.213.120.241/32,south-korea-streams14093
+discord-voice,35.213.65.165/32,south-korea-streams14095
 discord-voice,35.213.27.139/32,south-korea-streams14096
 discord-voice,35.213.38.139/32,south-korea-streams14098
 discord-voice,35.213.77.78/32,south-korea-streams14099
 discord-voice,35.213.107.131/32,south-korea-streams14102
 discord-voice,35.213.91.140/32,south-korea-streams14104
-discord-voice,35.213.97.28/32,south-korea-streams14105
 discord-voice,35.213.3.135/32,south-korea-streams14106
 discord-voice,35.213.44.153/32,south-korea-streams14107
+discord-voice,35.213.77.201/32,south-korea-streams14109
 discord-voice,35.213.114.37/32,south-korea-streams14110
 discord-voice,35.213.109.199/32,south-korea-streams14114
 discord-voice,35.213.111.109/32,south-korea-streams14115
@@ -17979,7 +17979,6 @@ discord-voice,35.216.15.201/32,south-korea13029
 discord-voice,35.216.11.127/32,south-korea13031
 discord-voice,35.216.47.219/32,south-korea13032
 discord-voice,35.216.123.155/32,south-korea13033
-discord-voice,35.216.10.207/32,south-korea13034
 discord-voice,35.216.126.251/32,south-korea13036
 discord-voice,35.216.101.192/32,south-korea13038
 discord-voice,35.216.101.185/32,south-korea13039
@@ -17998,7 +17997,6 @@ discord-voice,35.216.83.169/32,south-korea13055
 discord-voice,35.216.18.177/32,south-korea13056
 discord-voice,35.216.96.28/32,south-korea13057
 discord-voice,35.216.51.153/32,south-korea13059
-discord-voice,35.216.94.151/32,south-korea13060
 discord-voice,35.216.0.26/32,south-korea13061
 discord-voice,35.216.7.203/32,south-korea13062
 discord-voice,35.216.34.54/32,south-korea13063
@@ -18022,6 +18020,8 @@ discord-voice,35.216.23.2/32,south-korea13083
 discord-voice,35.216.85.134/32,south-korea13084
 discord-voice,35.216.1.2/32,south-korea13085
 discord-voice,35.216.16.253/32,south-korea13086
+discord-voice,35.216.91.11/32,south-korea13088
+discord-voice,35.216.67.218/32,south-korea13089
 discord-voice,35.216.22.198/32,south-korea13090
 discord-voice,35.216.48.198/32,south-korea13091
 discord-voice,35.216.58.5/32,south-korea13092
@@ -18038,6 +18038,7 @@ discord-voice,35.216.82.138/32,south-korea13103
 discord-voice,35.216.69.12/32,south-korea13105
 discord-voice,35.216.23.160/32,south-korea13106
 discord-voice,35.216.52.72/32,south-korea13107
+discord-voice,34.4.28.170/32,stage-scale10021
 discord-voice,34.0.70.92/32,tel-aviv12001
 discord-voice,34.0.78.156/32,tel-aviv12002
 discord-voice,34.0.85.67/32,tel-aviv12003
@@ -18048,9 +18049,7 @@ discord-voice,34.0.88.190/32,tel-aviv12008
 discord-voice,34.0.91.93/32,tel-aviv12009
 discord-voice,34.0.69.107/32,tel-aviv12010
 discord-voice,34.0.91.251/32,tel-aviv12011
-discord-voice,34.0.90.161/32,tel-aviv12013
 discord-voice,34.0.88.35/32,tel-aviv12014
-discord-voice,34.0.68.142/32,tel-aviv12015
 discord-voice,34.0.151.100/32,us-south12000
 discord-voice,34.0.131.20/32,us-south12001
 discord-voice,34.0.141.31/32,us-south12002
@@ -18067,7 +18066,6 @@ discord-voice,34.0.142.104/32,us-south12017
 discord-voice,34.0.135.185/32,us-south12018
 discord-voice,34.0.157.225/32,us-south12019
 discord-voice,34.0.139.147/32,us-south12020
-discord-voice,34.0.150.10/32,us-south12022
 discord-voice,34.0.146.226/32,us-south12023
 discord-voice,34.0.156.214/32,us-south12025
 discord-voice,34.0.152.101/32,us-south12026
@@ -18090,7 +18088,6 @@ discord-voice,34.0.141.54/32,us-south12046
 discord-voice,35.215.123.105/32,us-west20000
 discord-voice,35.215.79.31/32,us-west20002
 discord-voice,35.215.97.70/32,us-west20004
-discord-voice,35.215.121.15/32,us-west20005
 discord-voice,35.215.85.208/32,us-west20008
 fastly,16.5.61.0/24,
 fastly,23.154.64.0/24,
@@ -19593,7 +19590,6 @@ gthost,193.106.248.0/22,
 gthost,193.108.103.0/24,
 gthost,193.108.116.0/22,
 gthost,193.124.3.0/24,
-gthost,193.124.6.0/24,
 gthost,193.151.160.0/23,
 gthost,193.151.163.0/24,
 gthost,193.233.19.0/24,
@@ -20343,7 +20339,6 @@ oracle,132.145.0.0/21,
 oracle,132.145.32.0/19,
 oracle,132.145.64.0/18,
 oracle,132.145.128.0/17,
-oracle,132.226.247.0/24,
 oracle,134.49.202.0/24,
 oracle,134.65.52.0/22,
 oracle,134.70.8.0/21,
@@ -20423,7 +20418,6 @@ oracle,137.131.68.0/23,
 oracle,137.131.72.0/21,
 oracle,137.131.80.0/21,
 oracle,137.131.134.0/24,
-oracle,137.131.148.0/24,
 oracle,137.131.154.0/24,
 oracle,137.131.159.0/24,
 oracle,137.131.169.0/24,
@@ -20594,7 +20588,6 @@ oracle,146.181.114.0/24,
 oracle,146.181.178.0/24,
 oracle,146.181.244.0/24,
 oracle,146.235.24.0/24,
-oracle,146.235.29.0/24,
 oracle,146.235.56.0/24,
 oracle,146.235.63.0/24,
 oracle,146.235.248.0/21,
@@ -20948,7 +20941,7 @@ oracle,168.138.192.0/20,
 oracle,168.138.233.0/24,
 oracle,168.138.236.0/24,
 oracle,168.138.238.0/24,
-oracle,168.138.240.0/23,
+oracle,168.138.241.0/24,
 oracle,168.138.255.0/24,
 oracle,168.151.8.0/24,
 oracle,169.128.120.0/23,
@@ -23126,6 +23119,7 @@ ovh,132.243.215.0/24,
 ovh,134.195.148.0/23,
 ovh,135.84.231.0/24,
 ovh,135.125.0.0/16,
+ovh,135.126.26.0/24,
 ovh,135.148.0.0/16,
 ovh,136.0.95.0/24,
 ovh,136.143.200.0/24,
@@ -23305,7 +23299,6 @@ ovh,179.77.10.0/24,
 ovh,180.131.145.0/24,
 ovh,181.41.194.0/24,
 ovh,184.174.96.0/23,
-ovh,185.3.73.0/24,
 ovh,185.5.39.0/24,
 ovh,185.6.28.0/24,
 ovh,185.10.200.0/22,
