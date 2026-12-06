@@ -7441,6 +7441,7 @@ cloudflare,94.118.162.0/23,
 cloudflare,94.156.10.0/24,
 cloudflare,94.177.26.0/24,
 cloudflare,94.194.72.0/21,
+cloudflare,94.198.89.0/24,
 cloudflare,95.135.36.0/24,
 cloudflare,96.43.100.0/23,
 cloudflare,98.98.234.0/24,
@@ -11241,6 +11242,7 @@ constant,161.129.160.0/20,
 constant,162.43.224.0/19,
 constant,162.141.12.0/24,
 constant,162.141.187.0/24,
+constant,162.210.227.0/24,
 constant,163.5.46.0/24,
 constant,163.5.52.0/24,
 constant,163.5.82.0/24,
@@ -11352,7 +11354,6 @@ constant,178.95.197.0/24,
 constant,178.95.226.0/24,
 constant,178.95.254.0/24,
 constant,178.214.212.0/24,
-constant,178.214.214.0/24,
 constant,179.61.130.0/24,
 constant,179.61.209.0/24,
 constant,179.61.237.0/24,
@@ -11628,7 +11629,9 @@ constant,2602:810:6008::/48,
 constant,2602:f2dc:c6::/48,
 constant,2602:f2dc:d1::/48,
 constant,2602:f34c:20::/44,
-constant,2602:f34c:f100::/45,
+constant,2602:f34c:f100::/48,
+constant,2602:f34c:f102::/47,
+constant,2602:f34c:f104::/46,
 constant,2602:f34c:f108::/46,
 constant,2602:f34c:f10c::/47,
 constant,2602:f34c:f10e::/48,
@@ -12517,7 +12520,7 @@ constant,2602:ff03:a85::/48,
 constant,2602:ff03:a87::/48,
 constant,2602:ff03:a88::/48,
 constant,2602:ff03:a8a::/47,
-constant,2602:ff03:a8c::/47,
+constant,2602:ff03:a8c::/48,
 constant,2602:ff03:a92::/47,
 constant,2602:ff03:a96::/47,
 constant,2602:ff03:a98::/47,
@@ -12684,7 +12687,6 @@ constant,2602:ff03:c82::/47,
 constant,2602:ff03:c84::/47,
 constant,2602:ff03:c89::/48,
 constant,2602:ff03:c8d::/48,
-constant,2602:ff03:c92::/48,
 constant,2602:ff03:c95::/48,
 constant,2602:ff03:c96::/47,
 constant,2602:ff03:c9c::/48,
@@ -13029,11 +13031,10 @@ constant,2a10:2500::/29,
 constant,2a10:ccc1:400::/47,
 constant,2a10:ccc1:403::/48,
 constant,2a10:ccc1:405::/48,
-constant,2a10:ccc1:406::/47,
+constant,2a10:ccc1:406::/48,
 constant,2a10:ccc1:408::/47,
 constant,2a10:ccc1:40a::/48,
-constant,2a10:ccc1:40c::/47,
-constant,2a10:ccc1:40e::/48,
+constant,2a10:ccc1:40c::/46,
 constant,2a10:ccc1:412::/47,
 constant,2a10:ccc1:414::/46,
 constant,2a10:ccc1:418::/47,
@@ -13052,6 +13053,7 @@ constant,2a10:ccc1:43d::/48,
 constant,2a10:ccc1:43e::/47,
 constant,2a10:ccc1:440::/47,
 constant,2a10:ccc1:442::/48,
+constant,2a10:ccc1:444::/48,
 constant,2a10:ccc1:446::/48,
 constant,2a10:ccc1:448::/48,
 constant,2a10:ccc1:44a::/47,
@@ -13069,7 +13071,7 @@ constant,2a10:ccc1:46a::/47,
 constant,2a10:ccc1:46c::/47,
 constant,2a10:ccc1:46f::/48,
 constant,2a10:ccc1:470::/48,
-constant,2a10:ccc1:472::/47,
+constant,2a10:ccc1:472::/48,
 constant,2a10:ccc1:475::/48,
 constant,2a10:ccc1:476::/48,
 constant,2a10:ccc1:478::/47,
@@ -13081,7 +13083,7 @@ constant,2a10:ccc1:482::/47,
 constant,2a10:ccc1:487::/48,
 constant,2a10:ccc1:488::/46,
 constant,2a10:ccc1:48d::/48,
-constant,2a10:ccc1:48f::/48,
+constant,2a10:ccc1:48e::/47,
 constant,2a10:ccc1:490::/47,
 constant,2a10:ccc1:492::/48,
 constant,2a10:ccc1:495::/48,
@@ -13104,7 +13106,6 @@ constant,2a10:ccc1:4c1::/48,
 constant,2a10:ccc1:4c2::/48,
 constant,2a10:ccc1:4c4::/48,
 constant,2a10:ccc1:4c6::/47,
-constant,2a10:ccc1:4c9::/48,
 constant,2a10:ccc1:4ca::/47,
 constant,2a10:ccc1:4cd::/48,
 constant,2a10:ccc1:4ce::/47,
@@ -13114,8 +13115,7 @@ constant,2a10:ccc1:4da::/48,
 constant,2a10:ccc1:4de::/48,
 constant,2a10:ccc1:4e0::/48,
 constant,2a10:ccc1:4e2::/47,
-constant,2a10:ccc1:4e4::/47,
-constant,2a10:ccc1:4e6::/48,
+constant,2a10:ccc1:4e4::/46,
 constant,2a10:ccc1:4e8::/46,
 constant,2a10:ccc1:4ed::/48,
 constant,2a10:ccc1:4f1::/48,
@@ -13157,6 +13157,8 @@ constant,2a14:7583:8830::/45,
 constant,2a14:7583:8854::/46,
 constant,2a14:7583:8878::/46,
 constant,2a14:7583:8894::/46,
+constant,2a14:7583:88a4::/46,
+constant,2a14:7583:88c8::/46,
 constant,2a14:7583:e500::/40,
 constant,2a14:7583:ef30::/48,
 constant,2a14:7583:f014::/46,
@@ -13166,7 +13168,6 @@ constant,2a14:7583:f028::/46,
 constant,2a14:7583:f030::/45,
 constant,2a14:7583:f03c::/46,
 constant,2a14:7583:f048::/45,
-constant,2a14:7583:f058::/46,
 constant,2a14:7583:f074::/46,
 constant,2a14:7583:f07c::/46,
 constant,2a14:7583:f080::/46,
@@ -15208,7 +15209,9 @@ datacamp,163.5.36.0/24,
 datacamp,163.5.95.0/24,
 datacamp,163.5.136.0/24,
 datacamp,163.8.44.0/24,
+datacamp,163.245.61.0/24,
 datacamp,164.37.223.0/24,
+datacamp,164.138.0.0/24,
 datacamp,166.0.9.0/24,
 datacamp,166.0.31.0/24,
 datacamp,166.0.156.0/24,
@@ -15604,6 +15607,7 @@ datacamp,185.126.148.0/24,
 datacamp,185.126.150.0/23,
 datacamp,185.126.224.0/22,
 datacamp,185.139.236.0/24,
+datacamp,185.140.163.0/24,
 datacamp,185.143.230.0/24,
 datacamp,185.150.0.0/24,
 datacamp,185.155.54.0/24,
@@ -17451,7 +17455,6 @@ discord-voice,35.217.33.188/32,finland14030
 discord-voice,35.217.23.155/32,finland14032
 discord-voice,35.217.63.152/32,finland14033
 discord-voice,35.217.47.71/32,finland14034
-discord-voice,35.217.41.43/32,finland14038
 discord-voice,35.217.41.124/32,finland14039
 discord-voice,35.217.24.252/32,finland14040
 discord-voice,35.217.32.212/32,finland14043
@@ -17465,7 +17468,6 @@ discord-voice,35.217.6.54/32,finland14052
 discord-voice,35.217.34.78/32,finland14054
 discord-voice,35.217.43.187/32,finland14056
 discord-voice,35.217.47.60/32,finland14057
-discord-voice,35.217.49.159/32,finland14058
 discord-voice,35.217.41.192/32,finland14060
 discord-voice,35.217.42.230/32,finland14061
 discord-voice,35.217.51.254/32,finland14062
@@ -17480,8 +17482,10 @@ discord-voice,35.217.54.23/32,finland14076
 discord-voice,35.217.19.177/32,finland14078
 discord-voice,35.217.41.106/32,finland14079
 discord-voice,35.217.43.188/32,finland14082
+discord-voice,35.217.38.5/32,finland14084
 discord-voice,35.217.57.225/32,finland14085
 discord-voice,35.217.42.91/32,finland14088
+discord-voice,35.217.1.178/32,finland14091
 discord-voice,35.217.0.212/32,finland14093
 discord-voice,35.217.3.118/32,finland14094
 discord-voice,35.217.12.187/32,finland14096
@@ -17499,6 +17503,7 @@ discord-voice,35.217.25.158/32,finland14115
 discord-voice,35.217.1.249/32,finland14116
 discord-voice,35.217.28.208/32,finland14129
 discord-voice,35.217.23.62/32,finland14130
+discord-voice,35.217.10.28/32,finland14139
 discord-voice,35.217.7.37/32,finland14145
 discord-voice,34.0.61.63/32,santiago11000
 discord-voice,34.0.59.206/32,santiago11001
@@ -17513,13 +17518,13 @@ discord-voice,34.0.48.1/32,santiago11015
 discord-voice,34.0.62.249/32,santiago11016
 discord-voice,34.0.63.11/32,santiago11017
 discord-voice,34.0.52.5/32,santiago11019
-discord-voice,34.0.52.184/32,santiago11025
 discord-voice,34.0.54.6/32,santiago11029
 discord-voice,34.0.55.150/32,santiago11030
 discord-voice,34.0.48.90/32,santiago11032
 discord-voice,34.0.55.66/32,santiago11034
 discord-voice,34.0.56.6/32,santiago11036
 discord-voice,35.213.46.184/32,south-korea-streams14000
+discord-voice,35.213.28.165/32,south-korea-streams14001
 discord-voice,35.213.94.211/32,south-korea-streams14002
 discord-voice,35.213.107.182/32,south-korea-streams14003
 discord-voice,35.213.21.118/32,south-korea-streams14006
@@ -17527,7 +17532,6 @@ discord-voice,35.213.111.31/32,south-korea-streams14007
 discord-voice,35.213.80.31/32,south-korea-streams14008
 discord-voice,35.213.90.194/32,south-korea-streams14010
 discord-voice,35.213.40.177/32,south-korea-streams14013
-discord-voice,35.213.61.33/32,south-korea-streams14015
 discord-voice,35.213.93.132/32,south-korea-streams14016
 discord-voice,35.213.26.119/32,south-korea-streams14017
 discord-voice,35.213.32.12/32,south-korea-streams14021
@@ -17545,9 +17549,7 @@ discord-voice,35.213.33.4/32,south-korea-streams14043
 discord-voice,35.213.25.53/32,south-korea-streams14046
 discord-voice,35.213.58.176/32,south-korea-streams14051
 discord-voice,35.213.27.192/32,south-korea-streams14052
-discord-voice,35.213.125.204/32,south-korea-streams14053
 discord-voice,35.213.115.231/32,south-korea-streams14054
-discord-voice,35.213.7.179/32,south-korea-streams14057
 discord-voice,35.213.17.190/32,south-korea-streams14058
 discord-voice,35.213.59.235/32,south-korea-streams14059
 discord-voice,35.213.89.237/32,south-korea-streams14062
@@ -17572,6 +17574,7 @@ discord-voice,35.213.69.123/32,south-korea-streams14089
 discord-voice,35.213.58.42/32,south-korea-streams14090
 discord-voice,35.213.6.71/32,south-korea-streams14091
 discord-voice,35.213.31.3/32,south-korea-streams14092
+discord-voice,35.213.65.165/32,south-korea-streams14095
 discord-voice,35.213.38.139/32,south-korea-streams14098
 discord-voice,35.213.77.78/32,south-korea-streams14099
 discord-voice,35.213.107.131/32,south-korea-streams14102
@@ -17587,7 +17590,6 @@ discord-voice,35.213.29.126/32,south-korea-streams14131
 discord-voice,35.213.23.63/32,south-korea-streams14133
 discord-voice,35.213.33.36/32,south-korea-streams14135
 discord-voice,35.213.59.190/32,south-korea-streams14136
-discord-voice,35.213.21.220/32,south-korea-streams14137
 discord-voice,35.213.46.102/32,south-korea-streams14138
 discord-voice,35.213.109.107/32,south-korea-streams14139
 discord-voice,35.213.45.241/32,south-korea-streams14140
@@ -17619,7 +17621,6 @@ discord-voice,35.216.124.159/32,south-korea13044
 discord-voice,35.216.120.231/32,south-korea13046
 discord-voice,35.216.39.177/32,south-korea13047
 discord-voice,35.216.123.223/32,south-korea13049
-discord-voice,35.216.6.47/32,south-korea13054
 discord-voice,35.216.83.169/32,south-korea13055
 discord-voice,35.216.96.28/32,south-korea13057
 discord-voice,35.216.0.26/32,south-korea13061
@@ -17633,7 +17634,6 @@ discord-voice,35.216.99.92/32,south-korea13072
 discord-voice,35.216.66.145/32,south-korea13073
 discord-voice,35.216.42.205/32,south-korea13074
 discord-voice,35.216.25.152/32,south-korea13075
-discord-voice,35.216.77.242/32,south-korea13077
 discord-voice,35.216.108.255/32,south-korea13078
 discord-voice,35.216.14.188/32,south-korea13079
 discord-voice,35.216.8.199/32,south-korea13080
@@ -17641,6 +17641,7 @@ discord-voice,35.216.7.156/32,south-korea13082
 discord-voice,35.216.85.134/32,south-korea13084
 discord-voice,35.216.1.2/32,south-korea13085
 discord-voice,35.216.16.253/32,south-korea13086
+discord-voice,35.216.91.11/32,south-korea13088
 discord-voice,35.216.48.198/32,south-korea13091
 discord-voice,35.216.58.5/32,south-korea13092
 discord-voice,35.216.15.120/32,south-korea13093
@@ -19149,6 +19150,7 @@ gthost,163.5.49.0/24,
 gthost,166.1.36.0/24,
 gthost,167.17.64.0/21,
 gthost,167.88.60.0/22,
+gthost,167.148.2.0/24,
 gthost,169.197.140.0/22,
 gthost,170.101.96.0/22,
 gthost,170.101.100.0/23,
@@ -22663,6 +22665,7 @@ ovh,104.239.79.0/24,
 ovh,104.249.136.0/24,
 ovh,107.189.64.0/18,
 ovh,108.174.65.0/24,
+ovh,108.186.89.0/24,
 ovh,109.65.19.0/24,
 ovh,109.66.59.0/24,
 ovh,109.66.76.0/24,
