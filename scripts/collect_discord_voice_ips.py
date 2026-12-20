@@ -1,17 +1,23 @@
 #!/usr/bin/env python3
-"""Collect Discord voice domains from crt.sh PostgreSQL and resolve to IPs."""
+"""Collect Discord voice domains from certificate logs and resolve to IPs."""
 from __future__ import annotations
 
 import argparse
 import concurrent.futures
+import csv
 import ipaddress
 import json
+import os
 import socket
 import sys
 import time
 from collections import defaultdict
+from datetime import datetime
+from http.client import HTTPException
 from pathlib import Path
 from typing import Iterable, Sequence
+from urllib.error import HTTPError
+from urllib.request import urlopen
 
 try:
     import psycopg
@@ -40,8 +46,10 @@ WHERE plainto_tsquery('certwatch', '.discord.gg') @@ identities(CERTIFICATE)
 """
 DEFAULT_REGION_SLUGS: tuple[str, ...] = (
     "brazil",
+    "brussels",
     "bucharest",
     "dubai",
+    "eeu",
     "finland",
     "frankfurt",
     "hongkong",
@@ -49,6 +57,7 @@ DEFAULT_REGION_SLUGS: tuple[str, ...] = (
     "japan",
     "madrid",
     "milan",
+    "paris",
     "rotterdam",
     "santiago",
     "seattle",
@@ -63,6 +72,7 @@ DEFAULT_REGION_SLUGS: tuple[str, ...] = (
     "us-south",
     "us-west",
     "warsaw",
+    "weu",
 )
 
 
@@ -205,6 +215,103 @@ def fetch_ct_domains_from_postgres(
         return sorted(domains)
 
     raise RuntimeError(f"Failed to fetch crt.sh domains via PostgreSQL: {last_error}") from last_error
+
+
+CERTSPOTTER_URL = "https://api.certspotter.com/v1/issuances?domain=discord.gg&include_subdomains=true&expand=dns_names"
+
+
+def fetch_feed(url: str) -> str:
+    for attempt in range(3):
+        try:
+            with urlopen(url, timeout=25) as response:
+                return response.read().decode("utf-8")
+        except HTTPError as exc:
+            if exc.code < 500 or attempt == 2:
+                raise
+        except OSError:
+            if attempt == 2:
+                raise
+        time.sleep(2 ** attempt)
+    raise RuntimeError("Feed download failed")
+
+
+def read_cert_cache(path: Path | None) -> tuple[str, dict[str, int]]:
+    if path and path.is_file():
+        try:
+            state = json.loads(path.read_text(encoding="utf-8"))
+            cursor, domains = state["after"], state["domains"]
+            if (
+                isinstance(cursor, str) and cursor.isdigit()
+                and isinstance(domains, dict) and domains
+                and all(host.endswith(".discord.gg") and isinstance(expiry, int)
+                        for host, expiry in domains.items())
+            ):
+                return cursor, domains
+        except (OSError, ValueError, KeyError, TypeError):
+            pass
+        print("Invalid Cert Spotter cache, rebuilding", file=sys.stderr)
+    return "", {}
+
+
+def fetch_certspotter(cursor: str, cached: dict[str, int]) -> tuple[str, dict[str, int]]:
+    # Keep changes local until the API returns an empty page.
+    domains = cached.copy()
+    seen = {cursor}
+    while True:
+        page = json.loads(fetch_feed(CERTSPOTTER_URL + (f"&after={cursor}" if cursor else "")))
+        if not isinstance(page, list):
+            raise ValueError("Invalid Cert Spotter page")
+        if not page:
+            break
+        cursor = page[-1]["id"]
+        if not isinstance(cursor, str) or not cursor.isdigit() or cursor in seen:
+            raise ValueError("Invalid or repeated Cert Spotter cursor")
+        seen.add(cursor)
+        for cert in page:
+            if cert.get("revoked"):
+                continue
+            expiry = int(datetime.fromisoformat(cert["not_after"].replace("Z", "+00:00")).timestamp())
+            if not isinstance(cert["dns_names"], list):
+                raise ValueError("Missing certificate names")
+            for name in cert["dns_names"]:
+                host = name.lower()
+                if host.endswith(".discord.gg") and "*" not in host:
+                    domains[host] = max(expiry, domains.get(host, 0))
+    now = time.time()
+    active = {host: expiry for host, expiry in domains.items() if expiry > now}
+    if not active:
+        raise ValueError("No current discord.gg names in Cert Spotter")
+    return cursor, active
+
+
+def discover_voice_domains(**postgres) -> set[str]:
+    cache = os.getenv("DISCORD_CERT_CACHE")
+    path = Path(cache) if cache else None
+    cursor, cached = read_cert_cache(path)
+    hosts: set[str] = set()
+    try:
+        after, domains = fetch_certspotter(cursor, cached)
+    except (OSError, ValueError, KeyError, TypeError, AttributeError, HTTPException) as exc:
+        print(f"Cert Spotter unavailable: {exc}. Trying crt.sh", file=sys.stderr)
+        hosts.update(host for host, expiry in cached.items() if expiry > time.time())
+        # A cold start can coincide with an API outage. Recheck published names via DNS.
+        previous = Path(__file__).resolve().parents[1] / "all" / "all.csv"
+        if not cached and previous.is_file():
+            with previous.open(encoding="utf-8", newline="") as stream:
+                hosts.update(row["region"] + ".discord.gg" for row in csv.DictReader(stream)
+                             if row["provider"] == "discord-voice")
+        try:
+            hosts.update(fetch_ct_domains_from_postgres(**postgres))
+        except RuntimeError as err:
+            print(err, file=sys.stderr)
+    else:
+        hosts.update(domains)
+        if path and (after != cursor or domains != cached):
+            tmp = path.with_suffix(".tmp")
+            tmp.write_text(json.dumps({"after": after, "domains": domains}), encoding="utf-8")
+            tmp.replace(path)
+    print(f"Discord feeds: {len(hosts)} candidate names", file=sys.stderr)
+    return hosts
 
 
 def _match_region_label(label: str, ordered_regions: Sequence[str]) -> str | None:
@@ -370,7 +477,7 @@ def collect_voice_domain_ips(
     max_domains: int,
     progress_every: int,
 ) -> tuple[list[str], dict[str, set[str]], dict[str, list[str]], dict[str, str]]:
-    all_ct_domains = fetch_ct_domains_from_postgres(
+    candidates = discover_voice_domains(
         host=db_host,
         port=db_port,
         dbname=db_name,
@@ -378,17 +485,17 @@ def collect_voice_domain_ips(
         connect_timeout=db_connect_timeout,
         retries=retries,
     )
-    domains_by_region = extract_voice_domains(all_ct_domains, regions)
+    domains_by_region = extract_voice_domains(candidates, regions)
     all_domains = sorted({host for hosts in domains_by_region.values() for host in hosts})
     if max_domains > 0 and len(all_domains) > max_domains:
         all_domains = all_domains[:max_domains]
 
     if not all_domains:
-        raise RuntimeError("No matching domains were found in crt.sh response.")
+        raise RuntimeError("No matching domains were found in Discord feeds.")
 
     print(
         (
-            f"Source: crt.sh PostgreSQL | Will resolve {len(all_domains)} domains across "
+            f"Will resolve {len(all_domains)} domains across "
             f"{len(regions)} configured regions."
         ),
         file=sys.stderr,
@@ -447,8 +554,8 @@ def main() -> int:
         _write_lines(args.ips_out, unique_ips)
     if args.json_out:
         payload = {
-            "source": "crt.sh-postgresql",
-            "source_query": CRTSH_SQL_QUERY.strip(),
+            "source": "discord-voice",
+            "configured_feeds": [CERTSPOTTER_URL, "crt.sh-postgresql (fallback)"],
             "regions": regions,
             "domains_by_region": {
                 region: sorted(domains_by_region.get(region, set()))

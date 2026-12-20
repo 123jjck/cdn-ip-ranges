@@ -40,7 +40,7 @@ Most common files (IPv4 plain text):
 | Contabo | AS51167, AS141995 | ✅ | ✅ |
 | DataCamp | AS212238 | ✅ | ✅ |
 | DigitalOcean | AS14061 | ✅ | ✅ |
-| Discord Voice | [crt.sh + DNS resolve](scripts/update_cdn_lists.py#L204-L272) | ✅ | ❌ |
+| Discord Voice | [Cert Spotter + DNS (crt.sh fallback)](scripts/collect_discord_voice_ips.py) | ✅ | ❌ |
 | Fastly | AS54113 | ✅ | ✅ |
 | GCore | AS199524, AS202422 | ✅ | ✅ |
 | GleSYS | AS42708 | ✅ | ✅ |

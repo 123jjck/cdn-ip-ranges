@@ -11,6 +11,7 @@ permissions:
 jobs:
   update:
     runs-on: ubuntu-latest
+    concurrency: cdn-lists-${{ github.ref }}
     env:
       NETWORKSDB_API_KEY: ${{ secrets.NETWORKSDB_API_KEY }}
     steps:
@@ -27,7 +28,17 @@ jobs:
           python3 -m pip install --upgrade pip
           python3 -m pip install "psycopg[binary]" dnspython
 
+      - name: Restore and save Discord certificate state
+        uses: actions/cache@v5
+        with:
+          path: ${{ runner.temp }}/discord-certspotter.json
+          key: discord-certspotter-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            discord-certspotter-v1-
+
       - name: Generate CDN lists
+        env:
+          DISCORD_CERT_CACHE: ${{ runner.temp }}/discord-certspotter.json
         run: python3 scripts/update_cdn_lists.py
 
       - name: Set up Go

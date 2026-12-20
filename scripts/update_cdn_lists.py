@@ -187,7 +187,7 @@ def fetch_ripe_prefixes(asn: str) -> Sequence[PrefixEntry]:
 
 
 def fetch_discord_voice_ranges() -> Sequence[PrefixEntry]:
-    from collect_discord_voice_ips import DEFAULT_REGION_SLUGS, collect_voice_domain_ips
+    from collect_discord_voice_ips import DEFAULT_REGION_SLUGS, collect_voice_domain_ips, resolve_all_domains
 
     regions = list(DEFAULT_REGION_SLUGS)
     all_domains, _, resolved_by_domain, _ = collect_voice_domain_ips(
@@ -210,18 +210,12 @@ def fetch_discord_voice_ranges() -> Sequence[PrefixEntry]:
             "discord-voice: system resolver returned 0 resolved domains, retrying with udp",
             file=sys.stderr,
         )
-        all_domains, _, resolved_by_domain, _ = collect_voice_domain_ips(
-            regions=regions,
-            db_host="crt.sh",
-            db_port=5432,
-            db_name="certwatch",
-            db_user="guest",
-            db_connect_timeout=20,
+        resolved_by_domain, _ = resolve_all_domains(
+            domains=all_domains,
             resolver="udp",
             workers=24,
             timeout=2.0,
             retries=3,
-            max_domains=0,
             progress_every=500,
         )
 
